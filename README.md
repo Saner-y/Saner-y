@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Saner 👋
 
-<!--
-**Saner-y/Saner-y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer building AI products end to end: Python/FastAPI services, Next.js/React frontends and the LLM agents behind them.
 
-Here are some ideas to get you started:
+- 💼 Full-stack Developer at [Voltran](https://voltranapp.com), an AI-powered K-12 education platform
+- 🎓 Master's student in Intelligent Systems Engineering, İzmir Bakırçay University
+- 🤖 Working with LLM agents, evaluation and observability
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+**Backend:** Python, FastAPI, PostgreSQL, Supabase  
+**Frontend:** TypeScript, Next.js, React, Tailwind CSS  
+**AI:** LangGraph, LangSmith, OpenRouter, ElevenLabs  
+**Mobile:** Flutter, Dart
+
+### Featured work
+- **AI Image Editing:** [FastAPI backend](https://github.com/Saner-y/voltran_case_backend) and [Flutter Web frontend](https://github.com/Saner-y/volttan_case_frontend)
+- **[SinFlix](https://github.com/Saner-y/sinflix):** Flutter app case study
+- **[Viola Mimarlık](https://www.violamimarlik.com/):** company website with Next.js and Supabase
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/saneryesil/) · [saneryesil@hotmail.com](mailto:saneryesil@hotmail.com)
