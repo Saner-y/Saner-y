@@ -3,7 +3,6 @@
 Full-Stack Developer building AI products end to end: Python/FastAPI services, Next.js/React frontends and the LLM agents behind them.
 
 - 💼 Full-stack Developer at [Voltran](https://voltranapp.com), an AI-powered K-12 education platform
-- 🎓 Master's student in Intelligent Systems Engineering, İzmir Bakırçay University
 
 ### Tech stack
 
@@ -16,7 +15,7 @@ Full-Stack Developer building AI products end to end: Python/FastAPI services, N
 
 - **AI Image Editing:** [FastAPI backend](https://github.com/Saner-y/voltran_case_backend) and [Flutter Web frontend](https://github.com/Saner-y/volttan_case_frontend)
 - **[SinFlix](https://github.com/Saner-y/sinflix):** Flutter app case study
-- **[Viola Mimarlık](https://www.violamimarlik.com/):** company website with Next.js and Supabase
+- **[Viola Mimarlık](https://www.violamimarlik.com/):** architecture studio website with Astro, Sanity CMS and Cloudflare Workers
 
 ### Activity
 
